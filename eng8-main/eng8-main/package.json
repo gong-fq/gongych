@@ -1,0 +1,19 @@
+{
+  "name": "english-learning-playground",
+  "version": "1.0.0",
+  "description": "英语学习乐园 - 集成DeepSeek AI的互动学习应用",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": [
+    "english",
+    "learning",
+    "deepseek",
+    "ai",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT"
+}
